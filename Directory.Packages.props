@@ -20,7 +20,7 @@
   </ItemGroup>
   <ItemGroup>
     <!-- After an upgrade of these libraries the nuspec file should also be updated -->
-    <PackageVersion Include="Avalonia" Version="12.1.6" />
+    <PackageVersion Include="Avalonia" Version="12.2.0" />
     <PackageVersion Include="System.Drawing.Common" Version="10.0.15" />
   </ItemGroup>
 </Project>
